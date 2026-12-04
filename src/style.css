@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "DM Sans", sans-serif;
+  --color-brand: #8b5cf6;
+  --color-brand-dark: #6d28d9;
+  --color-ink: #17152b;
+  --color-lavender: #f5f3ff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: #17152b;
+  background: #ffffff;
+}
+
+button, a, textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #ddd6fe;
+  color: #4c1d95;
+}

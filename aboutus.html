@@ -1,56 +1,79 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="main.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@500;700&family=Rosario:wght@400;700&display=swap" rel="stylesheet">
-    <title>About Us</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — EmoInsight</title>
 </head>
-<body>
-    
-    <!-- Navigation Bar -->
-    <header class="app-bar">
-        <div class="app-bar__menu">
-            <button id="hamburgerButton">☰</button>
-        </div>
-        <div class="app-bar__brand">
-            <h1>EmoInsight</h1>
-        </div>
-        <nav id="navigationDrawer" class="app-bar__navigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="aboutus.html">About Us</a></li>
-                <li><a href="testkomentar.html">Test Komentar</a></li>
-            </ul>
-        </nav>
-    </header>
-  
-    <!-- Jumbotron Hero Element -->
-    <div class="hero" style="background-image: url(./img/emoji.webp);">
-        <div class="Jumbotron">
-            <h1 class="title">EmoInsight</h1>
-            <p class="desc">"Mengungkap Emosi Melalui Kata : Jelajahi Dunia Sentimen dengan EmoInsight"</p>
-        </div>
+<body class="bg-white">
+  <header class="sticky top-0 z-50 border-b border-violet-100 bg-white/90 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+      <a href="index.html" class="text-xl font-extrabold text-ink">Emo<span class="text-violet-600">Insight.</span></a>
+      <div class="hidden gap-8 text-sm font-semibold text-slate-600 md:flex">
+        <a href="index.html" class="hover:text-violet-600">Home</a>
+        <a href="aboutus.html" class="text-violet-600">About Us</a>
+        <a href="testkomentar.html" class="hover:text-violet-600">Test Komentar</a>
+      </div>
+      <button id="menuButton" aria-label="Buka menu" aria-expanded="false" class="rounded-lg border px-3 py-2 md:hidden">☰</button>
+    </nav>
+    <div id="mobileMenu" class="hidden border-t px-5 py-4 md:hidden">
+      <div class="flex flex-col gap-4 font-semibold">
+        <a href="index.html">Home</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="testkomentar.html">Test Komentar</a>
+      </div>
     </div>
+  </header>
 
-    <!-- Tentang -->
-    <div class="card-detail">
-        <h1><span class="tentang">TENTANG</span> <span class="emoinsight">EMOINSIGHT</span></h1>
-            <div class="section">
-                <p>Selamat datang di EmoInsight, platform inovatif yang didedikasikan untuk memahami dan menganalisis emosi dari komentar secara mendalam. Di EmoInsight, kami menggabungkan kecerdasan buatan canggih dengan teknik analisis sentimen yang mutakhir untuk memberikan wawasan yang berharga tentang perasaan dan pendapat yang tersembunyi di balik kata-kata. Kami percaya bahwa setiap komentar memiliki cerita emosionalnya sendiri, dan dengan EmoInsight, kami bertekad untuk membuka cerita tersebut.</p>
-            </div>
-            <div class="section">
-                <h2>TUJUAN UTAMA KAMI : MENDETEKSI EMOSI KOMENTAR</h1>
-                <p>Tujuan utama EmoInsight adalah memberikan pemahaman yang mendalam tentang sentimen online kepada pengguna kami. Kami bertekad untuk membantu perusahaan dan individu memahami perasaan, opini, dan pandangan yang tersembunyi di balik setiap komentar. Dengan demikian, kami tidak hanya ingin memberikan data tentang respons emosional dari audiens, tetapi juga ingin membantu pengguna dalam pengambilan keputusan yang tepat berdasarkan wawasan yang kami sediakan. Lebih dari itu, kami ingin meningkatkan keterlibatan dan kepuasan pelanggan dengan membantu mereka merespons secara efektif terhadap umpan balik, mengidentifikasi tren sentimen, dan membangun hubungan yang lebih kuat dengan audiens mereka.</p>
-            </div>
-    </div>
+  <main>
+    <section class="bg-[#111126] px-5 py-24 text-center text-white">
+      <span class="text-sm font-bold tracking-[0.25em] text-violet-300">GET TO KNOW US</span>
+      <h1 class="mx-auto mt-5 max-w-3xl text-4xl font-extrabold sm:text-5xl">Behind every word, there is an emotion.</h1>
+      <p class="mx-auto mt-6 max-w-2xl leading-8 text-slate-300">Mengenal lebih jauh EmoInsight dan bagaimana teknologi membantu memahami emosi melalui komentar.</p>
+    </section>
 
-    <footer>
-        <p>Copyright © 2024 - EmoInsight</p>
-    </footer>
-    
+    <section class="mx-auto grid max-w-7xl items-center gap-12 px-5 py-24 lg:grid-cols-2 lg:px-8">
+      <div>
+        <span class="text-sm font-bold tracking-widest text-violet-600">WHO WE ARE</span>
+        <h2 class="mt-4 text-3xl font-extrabold text-ink">Tentang EmoInsight</h2>
+        <p class="mt-6 leading-8 text-slate-600">Selamat datang di EmoInsight, platform yang didedikasikan untuk memahami dan menganalisis emosi dari komentar. Kami memanfaatkan teknik analisis teks dan Machine Learning untuk memberikan wawasan mengenai perasaan yang terkandung di balik kata-kata.</p>
+        <p class="mt-4 leading-8 text-slate-600">Setiap komentar memiliki cerita emosionalnya sendiri. EmoInsight hadir untuk membantu mengidentifikasi cerita tersebut melalui tiga kategori emosi: JOY, ANGER, dan FEAR.</p>
+      </div>
+      <div class="rounded-[2rem] bg-violet-50 p-8 sm:p-12">
+        <div class="grid grid-cols-3 gap-3">
+          <div class="rounded-2xl bg-amber-100 p-4 text-center"><img src="/img/joy.png" alt="Joy" class="mx-auto h-16 w-16 object-contain"><p class="mt-3 font-bold text-amber-800">JOY</p></div>
+          <div class="rounded-2xl bg-rose-100 p-4 text-center"><img src="/img/anger.png" alt="Anger" class="mx-auto h-16 w-16 object-contain"><p class="mt-3 font-bold text-rose-800">ANGER</p></div>
+          <div class="rounded-2xl bg-sky-100 p-4 text-center"><img src="/img/fear.png" alt="Fear" class="mx-auto h-16 w-16 object-contain"><p class="mt-3 font-bold text-sky-800">FEAR</p></div>
+        </div>
+        <h3 class="mt-8 text-xl font-extrabold text-ink">Our purpose</h3>
+        <p class="mt-3 leading-7 text-slate-600">Membantu pengguna memperoleh pemahaman mengenai emosi yang tersembunyi dalam sebuah komentar.</p>
+      </div>
+    </section>
+
+    <section class="bg-violet-50 px-5 py-24">
+      <div class="mx-auto max-w-7xl">
+        <div class="text-center">
+          <span class="text-sm font-bold tracking-widest text-violet-600">OUR PROCESS</span>
+          <h2 class="mt-4 text-3xl font-extrabold text-ink">Bagaimana EmoInsight bekerja?</h2>
+        </div>
+        <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="rounded-2xl bg-white p-7"><span class="text-3xl font-extrabold text-violet-500">01</span><h3 class="mt-5 font-bold text-ink">Input Komentar</h3><p class="mt-3 text-sm leading-7 text-slate-500">Pengguna memasukkan komentar yang ingin dianalisis.</p></article>
+          <article class="rounded-2xl bg-white p-7"><span class="text-3xl font-extrabold text-violet-500">02</span><h3 class="mt-5 font-bold text-ink">Preprocessing</h3><p class="mt-3 text-sm leading-7 text-slate-500">Teks diproses melalui tokenisasi, stopword removal, dan lemmatization.</p></article>
+          <article class="rounded-2xl bg-white p-7"><span class="text-3xl font-extrabold text-violet-500">03</span><h3 class="mt-5 font-bold text-ink">Naive Bayes</h3><p class="mt-3 text-sm leading-7 text-slate-500">Model mengklasifikasikan teks berdasarkan fitur TF-IDF.</p></article>
+          <article class="rounded-2xl bg-violet-600 p-7 text-white"><span class="text-3xl font-extrabold text-violet-200">04</span><h3 class="mt-5 font-bold">Hasil Emosi</h3><p class="mt-3 text-sm leading-7 text-violet-100">Sistem menampilkan kategori emosi hasil prediksi.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-5 py-20 text-center">
+      <h2 class="text-3xl font-extrabold text-ink">Explore your emotions</h2>
+      <p class="mt-4 text-slate-500">Coba langsung fitur klasifikasi emosi EmoInsight.</p>
+      <a href="testkomentar.html" class="mt-7 inline-flex rounded-full bg-violet-600 px-8 py-4 font-bold text-white hover:bg-violet-700">Test Komentar →</a>
+    </section>
+  </main>
+
+  <footer class="bg-[#111126] px-5 py-8 text-center text-sm text-slate-400">© <span data-year></span> EmoInsight. All rights reserved.</footer>
+  <script type="module" src="/src/main.js"></script>
 </body>
 </html>

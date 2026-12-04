@@ -1,0 +1,30 @@
+{
+  "name": "emoinsight-frontend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DimasAryansyah/naive-bayes-sentiment-analysis.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/DimasAryansyah/naive-bayes-sentiment-analysis/issues"
+  },
+  "homepage": "https://github.com/DimasAryansyah/naive-bayes-sentiment-analysis#readme",
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "concurrently": "^10.1.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.1"
+  }
+}
